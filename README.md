@@ -1,5 +1,7 @@
-# Cursor Workspace
+# FGLIFRS17_SIT
 
-Personal workspace for Cursor agents and Remote Control (Android / web).
+Cursor workspace for IFRS17 work, agents, and Remote Control (Android / web).
 
 Files are stored on `D:` to save space on `C:`.
+
+GitHub: https://github.com/Jesuisgino/FGLIFRS17_SIT
